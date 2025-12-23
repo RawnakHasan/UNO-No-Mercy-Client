@@ -8,6 +8,6 @@ import { Toaster } from "@/components/ui/sonner";
 createRoot(document.getElementById("root")!).render(
   <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
     <RouterProvider router={router} />
-    <Toaster />
+    <Toaster position="top-center" />
   </ThemeProvider>
 );

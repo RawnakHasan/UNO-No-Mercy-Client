@@ -1,8 +1,13 @@
 import useUserStore from "@/hooks/store/useUserStore";
-import { Button } from "./ui/button";
-import { Card, CardContent, CardFooter, CardHeader } from "./ui/card";
-import { Field, FieldGroup, FieldLabel } from "./ui/field";
-import { Input } from "./ui/input";
+import { Button } from "../../../components/ui/button";
+import {
+  Card,
+  CardContent,
+  CardFooter,
+  CardHeader,
+} from "../../../components/ui/card";
+import { Field, FieldGroup, FieldLabel } from "../../../components/ui/field";
+import { Input } from "../../../components/ui/input";
 import { useForm } from "react-hook-form";
 
 interface UsernameFormData {

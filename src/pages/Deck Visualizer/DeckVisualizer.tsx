@@ -2,6 +2,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Switch } from "@/components/ui/switch";
 import { generateDeck } from "@/types/game/DeckBuilder";
 import { useState } from "react";
+import "./DeckVisualizer.css";
 
 const DeckVisualizer = () => {
   const Deck = generateDeck();
@@ -61,41 +62,6 @@ const DeckVisualizer = () => {
           </Card>
         ))}
       </div>
-
-      <style>{`
-        .flip-card {
-          perspective: 1000px;
-        }
-
-        .flip-card-inner {
-          position: relative;
-          width: 100%;
-          height: 100%;
-          transition: transform 0.6s;
-          transform-style: preserve-3d;
-        }
-
-        .flip-card-inner.flipped {
-          transform: rotateY(180deg);
-        }
-
-        .flip-card:hover .flip-card-inner.flipped {
-          transform: rotateY(0deg);
-        }
-
-        .flip-card-front,
-        .flip-card-back {
-          position: absolute;
-          width: 100%;
-          height: 100%;
-          backface-visibility: hidden;
-          -webkit-backface-visibility: hidden;
-        }
-
-        .flip-card-back {
-          transform: rotateY(180deg);
-        }
-      `}</style>
     </div>
   );
 };

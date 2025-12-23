@@ -1,5 +1,4 @@
-import { Home } from "@/pages";
-import DeckVisualizer from "@/pages/DeckVisualizer";
+import { DeckVisualizer, Home } from "@/pages";
 import { createBrowserRouter } from "react-router";
 
 export const router = createBrowserRouter([

@@ -1,8 +1,6 @@
-import CreateGame from "@/components/CreateGame";
-import JoinGame from "@/components/JoinGame";
-import UsernameForm from "@/components/UsernameForm";
 import useUserStore from "@/hooks/store/useUserStore";
 import { generateDeck } from "@/types/game/DeckBuilder";
+import { CreateGame, JoinGame, UsernameForm } from "@/pages/Home/components";
 
 const Home = () => {
   const { username } = useUserStore();

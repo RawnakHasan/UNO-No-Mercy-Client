@@ -1,3 +1,4 @@
-import Home from "./Home";
+import { Home } from "@/pages/Home";
+import { DeckVisualizer } from "./Deck Visualizer";
 
-export { Home };
+export { Home, DeckVisualizer };
